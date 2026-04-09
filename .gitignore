@@ -1,0 +1,6 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.claude/plans/
+showcase/node_modules/
+showcase/dist/
